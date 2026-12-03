@@ -43,6 +43,14 @@ Professor of Electrical and Computer Engineering<br>
 
 With a background in fundamental physics and experience in high-tech startups, I work on **computational and data-driven modeling** in engineering and on the software engineering it takes. I release my work as open source and contribute to the projects it builds on. Four areas at the moment:
 
+### Code-based engineering
+
+Parametric CAD in Python and the engineering workflow built on it, from geometry to simulation and design optimization, and data-driven methods that learn from it.
+
+- [CAD as Code](/docs/cad-as-code/) – open-source book, developed alongside my teaching
+- [solidfunc](https://github.com/DavidMStraub/solidfunc) – experimental Python CAD library on three geometry kernels, see the [blog post](/posts/solidfunc---one-code-cad-api-on-three-kernels/)
+- [Programming CAx systems](/docs/teaching/) – my course at HM
+
 ### Fusion energy
 
 Microwave heating of fusion plasmas.
@@ -55,13 +63,6 @@ Microwave heating of fusion plasmas.
 Physics-based and data-driven modeling of next-generation cells and battery systems.
 
 - [PathSim-Batt](https://github.com/pathsim/pathsim-batt) – battery cell blocks I maintain for the [PathSim](https://pathsim.org) simulation framework, built on [PyBaMM](https://pybamm.org)
-
-### Code-based engineering
-
-Parametric modeling, geometry and design space exploration in Python.
-
-- [CAD as Code](/docs/cad-as-code/) – open-source book, developed alongside my teaching
-- [Programming CAx systems](/docs/teaching/) – my course at HM
 
 ### Open data and digital humanities
 
